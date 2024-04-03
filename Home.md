@@ -46,7 +46,7 @@ Hardware Resources Used:
 
  and creating an account on The Things Network.
 
-The Things Network (TTN) is a global decentralized network dedicated to the Internet of Things (IoT), utilizing LoRaWAN (Long Range Wide Area Network) technology. This network was created with the aim of providing an open and free infrastructure for connecting IoT devices over** long distances with minimal energy consumption**. All of these characteristics are ideal and align with our project.
+The Things Network (TTN) is a global decentralized network dedicated to the Internet of Things (IoT), utilizing LoRaWAN (Long Range Wide Area Network) technology. This network was created with the aim of providing an **open and free infrastructure for connecting IoT devices over long distances with minimal energy consumption** . All of these characteristics are ideal and align with our project.
 
 
 
