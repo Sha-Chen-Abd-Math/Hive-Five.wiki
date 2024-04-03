@@ -31,12 +31,17 @@ On the Hardware : we prototyped on a Labdec board followed by designing a printe
 For the software : we needed to program the microcontroller and connect it to the Things Network
 
 Software Resources Used:
+
 ◼ Electronic Design: KiCAD for designing printed circuit boards (PCB).
+
 ◼ Development Environment: Using the Arduino IDE for microcontroller programming.
 
 Hardware Resources Used:
+
 ◼ Laboratory Equipment:  oscilloscope, power supply, function generator, and soldering station.
+
 ◼ Fabrication Tools: Using an engraver and equipped workshop with cable sheath, a heat gun, a filing machine.
+
 ◼ Basic Components: Utilization of electronic components such as resistors, essential for building the embedded system.
 
  and creating an account on The Things Network.
